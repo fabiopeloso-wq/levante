@@ -1,0 +1,44 @@
+{
+  "1": {
+    "src": "img/days/day-01.webp",
+    "artist": "Davide Papalini",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corniglia-panorama_paese.jpg"
+  },
+  "2": {
+    "src": "img/days/day-02.webp",
+    "artist": "Mathieu Chollet - MChollet",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg"
+  },
+  "3": {
+    "src": "img/days/day-03.webp",
+    "artist": "kuhnmi",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manarola_shortly_before_Sunset_(32282683206).jpg"
+  },
+  "4": {
+    "src": "img/days/day-04.webp",
+    "artist": "Megan Mallen",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barolo_-_view_from_La_Morra_in_Piemonte,_Italy.jpg"
+  },
+  "5": {
+    "src": "img/days/day-05.webp",
+    "artist": "Davide Tomatis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedro_del_Libano_La_Morra.jpg"
+  },
+  "6": {
+    "src": "img/days/day-06.webp",
+    "artist": "Tomatis Davide",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grinzane_Cavour_castle.jpg"
+  },
+  "7": {
+    "src": "img/days/day-07.webp",
+    "artist": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stresa_Vista_sul_Lago_Maggiore_15.jpg"
+  }
+}

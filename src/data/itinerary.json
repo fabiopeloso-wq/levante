@@ -14,8 +14,8 @@
       "image": {
         "src": "img/days/day-01.webp",
         "alt": "Corniglia auf seinem Felsvorsprung hoch über dem Ligurischen Meer, umgeben von Rebterrassen",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "credit": "Foto: Davide Papalini · CC BY-SA 3.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Corniglia-panorama_paese.jpg"
       },
       "peak": {
         "name": "Terrazza Santa Maria",
@@ -47,9 +47,9 @@
       "stay": { "type": "casa", "text": "Zurück in der Wohnung in Corniglia — der Shuttle vom Bahnhof spart die 382 Stufen." },
       "image": {
         "src": "img/days/day-02.webp",
-        "alt": "Blick vom Sentiero Azzurro auf Vernazza mit seinem Hafenbecken und dem Castello Doria",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Blick von oben auf Vernazza mit seinem runden Hafenbecken und der Mole im türkisblauen Meer",
+        "credit": "Foto: Mathieu Chollet · CC BY-SA 4.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg"
       },
       "peak": {
         "name": "Vernazza vom Küstenweg",
@@ -81,9 +81,9 @@
       "stay": { "type": "casa", "text": "Letzte Nacht in Corniglia — morgen früh packen, Check-out um 10:00." },
       "image": {
         "src": "img/days/day-03.webp",
-        "alt": "Manarola in der Abendsonne, die bunten Häuser leuchten über dem kleinen Hafen",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Manarola kurz vor Sonnenuntergang, die bunten Häuser leuchten warm über dem Fels und dem kleinen Hafen",
+        "credit": "Foto: kuhnmi · CC BY 2.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Manarola_shortly_before_Sunset_(32282683206).jpg"
       },
       "peak": {
         "name": "Manarola vom Meer",
@@ -115,9 +115,9 @@
       "stay": { "type": "bnb", "text": "Villa Bricco dei Cogni (Claudia), Frazione Rivalta — drei Nächte mit Panoramapool zwischen den Rebzeilen." },
       "image": {
         "src": "img/days/day-04.webp",
-        "alt": "Wellige Weinberge der Langhe bei La Morra, am Horizont die Alpen",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Blick von La Morra über das Rebenmeer der Langhe auf das Dorf Barolo",
+        "credit": "Foto: Megan Mallen · CC BY 2.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Barolo_-_view_from_La_Morra_in_Piemonte,_Italy.jpg"
       },
       "peak": {
         "name": "Belvedere di La Morra",
@@ -148,9 +148,9 @@
       "stay": { "type": "bnb", "text": "Villa Bricco dei Cogni — abends Grillenzirpen, Pool und ein Glas auf der Terrasse." },
       "image": {
         "src": "img/days/day-05.webp",
-        "alt": "Der freistehende Cedro del Libano auf seiner Hügelkuppe zwischen den Weinbergen von La Morra",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Der mächtige, freistehende Cedro del Libano auf seiner Hügelkuppe über den Weinbergen von La Morra",
+        "credit": "Foto: Davide Tomatis · CC BY-SA 4.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Cedro_del_Libano_La_Morra.jpg"
       },
       "peak": {
         "name": "Cedro del Libano",
@@ -182,9 +182,9 @@
       "stay": { "type": "bnb", "text": "Letzte Nacht im B&B — morgen geht es über die Alpen heim." },
       "image": {
         "src": "img/days/day-06.webp",
-        "alt": "Das Castello di Grinzane Cavour thront über den Weinbergen der Langhe",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Das Castello di Grinzane Cavour in warmem Abendlicht",
+        "credit": "Foto: Tomatis Davide · CC BY-SA 4.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Grinzane_Cavour_castle.jpg"
       },
       "peak": {
         "name": "Castello di Grinzane Cavour",
@@ -216,9 +216,9 @@
       "stay": { "type": "home", "text": "Daheim in Uster — mit Barolo im Kofferraum und Salz auf der Haut." },
       "image": {
         "src": "img/days/day-07.webp",
-        "alt": "Blick über den Lago Maggiore mit Booten und Bergen am Horizont",
-        "credit": "Wikimedia Commons",
-        "source": "https://commons.wikimedia.org"
+        "alt": "Ufer des Lago Maggiore bei Stresa mit Booten auf dem blauen Wasser und Bergen am Horizont",
+        "credit": "Foto: Zairon · CC BY-SA 4.0 · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Stresa_Vista_sul_Lago_Maggiore_15.jpg"
       },
       "peak": {
         "name": "Ein letztes Mittagessen am See",
