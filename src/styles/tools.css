@@ -1,0 +1,261 @@
+/* ============ IL CONTO (Barolo-Welt) ============ */
+.budget__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.4rem;
+  align-items: start;
+}
+.budget__form {
+  border: 1px solid var(--linea);
+  padding: 1.7rem 1.6rem;
+  display: grid;
+  gap: 1.1rem;
+  background: var(--carta-card);
+}
+.budget__form h3, .budget__out h3 {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--barolo);
+}
+.field { display: grid; gap: 0.35rem; }
+.field__label {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-size: 0.82rem; color: var(--inchiostro-dim);
+}
+.field input[type='number'] {
+  background: var(--carta);
+  border: 1px solid var(--linea);
+  padding: 0.55rem 0.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--inchiostro);
+  width: 100%;
+  border-radius: 0;
+}
+.field input[type='number']:focus-visible { outline-offset: 0; border-color: var(--barolo); }
+.field--row { grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+
+.tip {
+  position: static;
+  width: 17px; height: 17px;
+  display: inline-grid; place-items: center;
+  border: 1px solid var(--linea);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--inchiostro-dim);
+  cursor: help;
+  flex: none;
+}
+.tip:hover, .tip:focus-visible { color: var(--barolo); border-color: var(--barolo); }
+/* Tooltip spannt sich über die ganze Zeile (Anker: .field__label / .ferry) —
+   so kann er an keinem Bildschirmrand abgeschnitten werden */
+.field__label, .ferry { position: relative; }
+.tip__text {
+  position: absolute; bottom: calc(100% + 8px); left: 0; right: 0;
+  background: var(--sera);
+  border: 1px solid var(--linea);
+  padding: 0.7rem 0.85rem;
+  font-size: 0.74rem;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: #e8d9c2;
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.2s;
+  z-index: 20;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.tip:hover .tip__text, .tip:focus-visible .tip__text { opacity: 1; visibility: visible; }
+
+.budget__ferries { display: grid; gap: 0.5rem; }
+.ferry {
+  display: flex; align-items: center; gap: 0.7rem;
+  font-size: 0.84rem; color: var(--inchiostro-dim);
+  cursor: pointer;
+  padding: 0.35rem 0;
+}
+.ferry input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.ferry__box {
+  width: 17px; height: 17px; flex: none;
+  border: 1px solid var(--linea);
+  display: grid; place-items: center;
+  transition: border-color 0.2s, background 0.2s;
+}
+.ferry__box::after {
+  content: ''; width: 9px; height: 9px;
+  background: var(--barolo);
+  transform: scale(0);
+  transition: transform 0.15s;
+}
+.ferry input:checked + .ferry__box { border-color: var(--barolo); }
+.ferry input:checked + .ferry__box::after { transform: scale(1); }
+.ferry input:focus-visible + .ferry__box { outline: 2px solid var(--terracotta); outline-offset: 2px; }
+.ferry__price { margin-left: auto; font-family: var(--font-mono); font-size: 0.78rem; color: var(--inchiostro); }
+
+.budget__out {
+  border: 1px solid var(--linea);
+  padding: 1.7rem 1.6rem;
+  background: var(--carta-card);
+  position: sticky;
+  top: 1.5rem;
+}
+.budget__totals { display: flex; gap: 2.5rem; align-items: flex-end; margin: 1.1rem 0 1.6rem; flex-wrap: wrap; }
+.budget__total b, .budget__pp b {
+  display: block;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.budget__total b { font-size: clamp(1.9rem, 3.5vw, 2.7rem); color: var(--inchiostro); }
+.budget__pp b { font-size: clamp(2.6rem, 5vw, 3.8rem); color: var(--barolo); }
+.budget__total span, .budget__pp span {
+  font-family: var(--font-mono); font-size: 0.64rem;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--inchiostro-dim);
+  display: block; margin-bottom: 0.45rem;
+}
+.budget__bars { width: 100%; height: auto; }
+.budget__bars text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--inchiostro-dim);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.budget__bars text.val { fill: var(--inchiostro); text-anchor: end; }
+.budget__bars rect.track { fill: var(--carta-deep); }
+.budget__note { margin-top: 1.2rem; font-size: 0.72rem; color: var(--inchiostro-dim); font-family: var(--font-mono); }
+
+.budget__extras {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.4rem;
+}
+.budget__savings {
+  border: 1px dashed var(--oliva);
+  padding: 1.5rem 1.5rem;
+}
+.budget__savings h4 { font-family: var(--font-display); font-weight: 640; font-variation-settings: 'SOFT' 70, 'WONK' 1; font-size: 1.4rem; color: var(--oliva); }
+.budget__savings p { font-size: 0.88rem; color: var(--inchiostro-dim); margin-top: 0.6rem; }
+.budget__savings .beer { margin-top: 0.9rem; font-size: 0.85rem; color: var(--inchiostro); }
+.budget__fines { border: 1px solid var(--linea); padding: 1.5rem 1.5rem; background: var(--carta-card); }
+.budget__fines h4 { font-family: var(--font-display); font-weight: 640; font-variation-settings: 'SOFT' 70, 'WONK' 1; font-size: 1.4rem; color: var(--warn); }
+.budget__fines .limits { font-family: var(--font-mono); font-size: 0.7rem; color: var(--inchiostro-dim); margin-top: 0.4rem; }
+.budget__fines table { width: 100%; border-collapse: collapse; margin-top: 0.9rem; font-size: 0.85rem; }
+.budget__fines td { padding: 0.45rem 0; border-bottom: 1px dashed var(--linea); color: var(--inchiostro-dim); }
+.budget__fines td:last-child { text-align: right; font-family: var(--font-mono); color: var(--warn); white-space: nowrap; }
+.budget__fines .note { font-size: 0.76rem; color: var(--inchiostro-dim); margin-top: 0.8rem; }
+
+@media (max-width: 980px) {
+  .budget__layout, .budget__extras { grid-template-columns: 1fr; }
+  .budget__out { position: static; }
+}
+@media (max-width: 640px) {
+  .budget__fines td:last-child { white-space: normal; }
+}
+
+/* ============ VALIGIA ============ */
+.packing__bar {
+  display: flex; align-items: center; gap: 1.4rem;
+  margin-bottom: 1.6rem;
+  flex-wrap: wrap;
+}
+.packing__total { flex: 1; min-width: 220px; }
+.packing__total-label {
+  display: flex; justify-content: space-between;
+  font-family: var(--font-mono); font-size: 0.7rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--inchiostro-dim); margin-bottom: 0.45rem;
+}
+.packing__total-label b { color: var(--terracotta); }
+.progress {
+  height: 5px; background: var(--carta-deep);
+  overflow: hidden;
+}
+.progress i {
+  display: block; height: 100%;
+  background: linear-gradient(90deg, var(--terracotta), var(--limone));
+  transform-origin: left;
+  transform: scaleX(var(--p, 0));
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.packing__reset {
+  font-family: var(--font-mono); font-size: 0.68rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--inchiostro-dim);
+  border: 1px solid var(--linea);
+  padding: 0.55rem 1rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.packing__reset:hover { color: var(--warn); border-color: var(--warn); }
+.packing__reset.is-armed { color: var(--warn); border-color: var(--warn); }
+
+.packing__cols { columns: 2; column-gap: 1.4rem; }
+.pack-cat {
+  break-inside: avoid;
+  border: 1px solid var(--linea);
+  background: var(--carta-card);
+  padding: 1.4rem 1.4rem 1.2rem;
+  margin-bottom: 1.4rem;
+}
+.pack-cat__head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.7rem; }
+.pack-cat__name { font-family: var(--font-display); font-weight: 640; font-variation-settings: 'SOFT' 70, 'WONK' 1; font-size: 1.5rem; }
+.pack-cat__count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--terracotta); }
+.pack-cat .progress { margin-bottom: 1rem; }
+.pack-cat__items { display: grid; gap: 0.15rem; }
+.pack-item {
+  display: flex; align-items: flex-start; gap: 0.7rem;
+  padding: 0.4rem 0.3rem;
+  font-size: 0.88rem; color: var(--inchiostro-dim);
+  cursor: pointer;
+  transition: color 0.2s;
+  border-radius: 2px;
+}
+.pack-item:hover { color: var(--inchiostro); background: color-mix(in srgb, var(--carta-warm) 70%, transparent); }
+.pack-item input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pack-item__box {
+  width: 17px; height: 17px; flex: none;
+  margin-top: 0.18rem;
+  border: 1px solid var(--linea);
+  display: grid; place-items: center;
+  transition: border-color 0.2s;
+  background: #fff;
+}
+.pack-item__box svg { width: 11px; height: 11px; stroke: var(--terracotta); stroke-width: 2.5; fill: none; stroke-dasharray: 14; stroke-dashoffset: 14; transition: stroke-dashoffset 0.25s; }
+.pack-item input:checked + .pack-item__box { border-color: var(--terracotta); }
+.pack-item input:checked + .pack-item__box svg { stroke-dashoffset: 0; }
+.pack-item input:checked ~ .pack-item__label { opacity: 0.45; }
+.pack-item input:focus-visible + .pack-item__box { outline: 2px solid var(--mare); outline-offset: 2px; }
+.pack-item__label { transition: opacity 0.25s; }
+.packing__note { font-size: 0.8rem; color: var(--inchiostro-dim); margin-top: 0.4rem; }
+
+@media (max-width: 860px) {
+  .packing__cols { columns: 1; }
+}
+
+/* ============ SPRITZLIGHT (Easter Egg) ============ */
+.spritzlight {
+  position: fixed; inset: 0; z-index: 88;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(80% 80% at 50% 70%, color-mix(in srgb, var(--limone) 34%, transparent), transparent 70%);
+  mix-blend-mode: multiply;
+}
+
+/* ============ PRINT — nur die Valigia ============ */
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .hero, .noi, .route, .days, .rules, .budget, .cucina, .case, .footer,
+  .thread, .hud, .grain, .skip-link, .spritzlight, .packing__reset { display: none !important; }
+  .packing { padding: 0; }
+  .packing .section__eyebrow { color: #000; }
+  .packing .section__title, .pack-cat__name { color: #000; }
+  .section__lead, .pack-item, .pack-item__label, .packing__note, .pack-cat__count, .packing__total-label { color: #333; }
+  .pack-cat { border: 1px solid #999; background: none; }
+  .pack-item__box { border-color: #666; }
+  .packing__cols { columns: 2; }
+  .will-reveal { opacity: 1 !important; transform: none !important; }
+}

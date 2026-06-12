@@ -1,0 +1,241 @@
+{
+  "stand": "2026-06-12",
+  "days": [
+    {
+      "day": 1, "date": "2026-07-03", "title": "Über den Berg ans Meer",
+      "route": "Uster → Gotthard → Corniglia", "km": 530, "drive": "6 h", "mezzo": null,
+      "coord": { "lat": 44.1184, "lng": 9.6582 }, "alt": 100,
+      "highlights": [
+        "05:30 Abfahrt — wer den Gotthard am Freitag im Juli unterschätzt, steht",
+        "Check-in ab 15:00 bei Cristiana, Via Serra 28 — vorher Parkplatz oberhalb des Dorfs",
+        "Abends gehört Corniglia wieder den Einheimischen — und euch"
+      ],
+      "stay": { "type": "casa", "text": "Wohnung von Cristiana, Via Serra 28, 2. Stock — drei Nächte über dem Meer." },
+      "image": {
+        "src": "img/days/day-01.webp",
+        "alt": "Corniglia auf seinem Felsvorsprung hoch über dem Ligurischen Meer, umgeben von Rebterrassen",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Terrazza Santa Maria",
+        "text": "Am Ende der Via Fieschi öffnet sich das Dorf auf eine Terrasse hundert Meter über dem Wasser — die ganze Küste von Punta Mesco bis Punta Manara liegt da. Der erste Beweis, dass sich die 470 Kilometer gelohnt haben. Sonnenuntergang: 21:08 Uhr.",
+        "facts": [
+          { "k": "Etappe", "v": "530 km · ~6 h netto" },
+          { "k": "Abfahrt", "v": "05:30 · Uster" },
+          { "k": "Check-in", "v": "ab 15:00 · Via Serra 28" }
+        ]
+      },
+      "plan": [
+        { "t": "05:30", "title": "Abfahrt Uster", "text": "Thermoskaffee, Playlist, A2 Richtung Süden. Vor 7 Uhr am Gotthard heisst: durchfahren statt anstehen." },
+        { "t": "09:30", "title": "Autogrill-Frühstück", "text": "Hinter Mailand: erster echter Espresso al banco. Cornetto dazu — ab jetzt gelten italienische Regeln." },
+        { "t": "13:00", "title": "Ankunft Corniglia", "text": "Ausfahrt La Spezia (nicht Brugnato!), dann 40 Minuten SP370/SP51 — eng, kurvig, schön. Parkplatz oberhalb des Dorfs (~2.50 €/h), Gepäck in Etappen — das Dorf ist Fusszone." },
+        { "t": "15:00", "title": "Check-in bei Cristiana", "text": "Via Serra 28, zweiter Stock. Auspacken, durchatmen, erste Runde durchs Dorf zur Terrazza Santa Maria." },
+        { "t": "19:30", "title": "Erster Abend", "text": "Aperitivo bei Terra Rossa (Via Fieschi 58, einer der 8 Terrassentische — reserviert). Danach Spaziergang im leeren Dorf." }
+      ],
+      "planB": "Ab 3 km Stau am Gotthard-Nordportal lohnt sich der San Bernardino (A13) — knapp 30 Minuten Umweg, aber er rollt fast immer."
+    },
+    {
+      "day": 2, "date": "2026-07-04", "title": "Der blaue Weg",
+      "route": "Corniglia → Vernazza → Monterosso", "km": 0, "drive": "6.5 km zu Fuss", "mezzo": "Zug zurück",
+      "coord": { "lat": 44.1349, "lng": 9.6541 }, "alt": 3,
+      "highlights": [
+        "Sentiero Azzurro um 7:30 — vor der Hitze und vor den Tagesgästen",
+        "Der Vernazza-Blick vom Küstenweg ist das berühmteste Foto Liguriens",
+        "Nachmittag: Liegen am Fegina-Strand, das Meer hat 24 Grad"
+      ],
+      "stay": { "type": "casa", "text": "Zurück in der Wohnung in Corniglia — der Shuttle vom Bahnhof spart die 382 Stufen." },
+      "image": {
+        "src": "img/days/day-02.webp",
+        "alt": "Blick vom Sentiero Azzurro auf Vernazza mit seinem Hafenbecken und dem Castello Doria",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Vernazza vom Küstenweg",
+        "text": "Zwanzig Minuten vor Vernazza biegt der Weg um einen Rücken, und das Dorf liegt plötzlich unter euch: der runde Hafen, der Turm, die Boote. Es ist der Blick von jeder Postkarte — nur dass ihr ihn euch erlaufen habt, bevor die Massen kamen.",
+        "facts": [
+          { "k": "Corniglia–Vernazza", "v": "3.2 km · ~1.5 h · offen" },
+          { "k": "Vernazza–Monterosso", "v": "3.3 km · ~1.8 h · offen" },
+          { "k": "Cinque Terre Card", "v": "Trekking ab 7.50 €/Tag" }
+        ]
+      },
+      "plan": [
+        { "t": "07:30", "title": "Aufbruch Sentiero Azzurro", "text": "Direkt ab Dorf Richtung Vernazza. Profilsohlen sind Pflicht — auf dem Weg gibt es Bussen für Flip-Flops. Wasser mitnehmen, der Weg ist schattenlos." },
+        { "t": "09:15", "title": "Vernazza", "text": "Espresso am Hafen, Füsse ins Wasser, Castello Doria. Weiter nach Monterosso, bevor die Sonne hoch steht." },
+        { "t": "11:30", "title": "Monterosso · Fegina", "text": "Der einzige echte Sandstrand der Cinque Terre. Zwei Liegen + Schirm ~25–30 €. Mittag: Acciughe di Monterosso — die Sardellen, die hier Kult sind." },
+        { "t": "16:30", "title": "Zug zurück", "text": "Cinque Terre Express, alle 20 Minuten. In Corniglia den Shuttle nehmen (mit Card gratis) — oder die 382 Stufen der Lardarina als Tagesabschluss." },
+        { "t": "19:00", "title": "Abend in Corniglia", "text": "Tisch um 19:00 bei A Cantina de Mananan (reserviert!) — Trofie al Pesto in einer Osteria mit zwanzig Plätzen." }
+      ],
+      "planB": "Über 32 Grad angesagt? Nur Corniglia–Vernazza wandern, dann direkt an den Strand — der zweite Abschnitt läuft euch nicht davon."
+    },
+    {
+      "day": 3, "date": "2026-07-05", "title": "Liebesweg & Glitzerwasser",
+      "route": "Riomaggiore → Via dell'Amore → Manarola", "km": 0, "drive": "Zug + Boot", "mezzo": "Sunset-Boot",
+      "coord": { "lat": 44.1069, "lng": 9.7295 }, "alt": 100,
+      "highlights": [
+        "Via dell'Amore: nur mit reserviertem Zeitfenster, Einbahn Riomaggiore → Manarola",
+        "Mittag: Bad in der Marina di Corniglia — die Bucht, die den Tagesgästen zu steil ist",
+        "Abends aufs Wasser: Sonnenuntergangs-Bootstour mit Aperitivo"
+      ],
+      "stay": { "type": "casa", "text": "Letzte Nacht in Corniglia — morgen früh packen, Check-out um 10:00." },
+      "image": {
+        "src": "img/days/day-03.webp",
+        "alt": "Manarola in der Abendsonne, die bunten Häuser leuchten über dem kleinen Hafen",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Manarola vom Meer",
+        "text": "Die Dörfer sind für Boote gebaut worden, nicht für Züge — vom Wasser aus setzen sie sich zusammen: Terrassen, Türme, Farben. Wenn die Sonne hinter Punta Mesco fällt und das Glas kalt ist, ist das der Moment der ganzen Reise.",
+        "facts": [
+          { "k": "Via dell'Amore", "v": "900 m · Zeitfenster 30 Min" },
+          { "k": "Bootstour Sunset", "v": "~111 Fr. p. P. · ab Manarola" },
+          { "k": "Wassertemperatur", "v": "24–25 °C" }
+        ]
+      },
+      "plan": [
+        { "t": "08:30", "title": "Zug nach Riomaggiore", "text": "Durch alle Tunnel bis zur ersten der fünf. Gasse runter zum Hafen, Espresso mit Blick auf die gestapelten Boote." },
+        { "t": "10:00", "title": "Via dell'Amore", "text": "Reserviertes Zeitfenster, Eingang links vom Bahnhof. 900 Meter in den Fels gehauene Liebeserklärung — Einbahn nach Manarola." },
+        { "t": "12:30", "title": "Marina di Corniglia", "text": "Zurück «daheim»: die kleine Felsbucht unterhalb des Dorfs. Tiefes, klares Wasser, Badeschuhe an, abtauchen. Siesta." },
+        { "t": "18:30", "title": "Sunset-Bootstour", "text": "Ab Manarola aufs Wasser: die Küste im Abendlicht, Aperitivo an Bord, Schwimmstopp in einer Bucht. Sonnenuntergang 21:08." },
+        { "t": "21:30", "title": "Basilikum-Glace", "text": "Alberto Gelateria, Via Fieschi 74 — die Basilikum-Glace ist die Spezialität des Hauses. Der korrekte Schlusspunkt für Ligurien." }
+      ],
+      "planB": "Wellengang und das Boot bleibt im Hafen? Nessun Dorma in Manarola: Limoncino-Spritz auf der Kultterrasse, gleicher Sonnenuntergang, fester Boden."
+    },
+    {
+      "day": 4, "date": "2026-07-06", "title": "Vom Salz zum Nebbiolo",
+      "route": "Corniglia → Genua → La Morra", "km": 280, "drive": "3.3 h", "mezzo": null,
+      "coord": { "lat": 44.6396, "lng": 7.9344 }, "alt": 513,
+      "highlights": [
+        "Check-out 10:00 — ein letzter Espresso an der Via Fieschi",
+        "Vom Meer in die Weinberge: die Langhe sind UNESCO-Welterbe",
+        "Abends: Belvedere von La Morra — die Hügel bis zum Monviso"
+      ],
+      "stay": { "type": "bnb", "text": "Villa Bricco dei Cogni (Claudia), Frazione Rivalta — drei Nächte mit Panoramapool zwischen den Rebzeilen." },
+      "image": {
+        "src": "img/days/day-04.webp",
+        "alt": "Wellige Weinberge der Langhe bei La Morra, am Horizont die Alpen",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Belvedere di La Morra",
+        "text": "La Morra ist der Balkon der Langhe: vom Belvedere am Dorfrand fällt der Blick über ein Meer aus Rebzeilen — Barolo, Castiglione Falletto, Monforte — bis zur weissen Wand des Monviso. Hier versteht man, warum die UNESCO das hier schützt.",
+        "facts": [
+          { "k": "Etappe", "v": "280 km · ~3.3 h" },
+          { "k": "Check-in", "v": "ab 15:00 · Bricco Cogni 39" },
+          { "k": "UNESCO", "v": "Weinlandschaft seit 2014" }
+        ]
+      },
+      "plan": [
+        { "t": "10:00", "title": "Check-out & Abfahrt", "text": "Gepäck in Etappen zum Parkplatz, letzter Blick aufs Meer. SP51 zurück zur Autobahn." },
+        { "t": "13:30", "title": "Ankunft Langhe", "text": "Über Genua und Asti in die Hügel. Achtung: die A33 bei Alba ist Free-Flow-Maut ohne Schranke — Kennzeichen wird gefilmt, online zahlen (asticunico.it). Einkauf in Alba: Wasser, Früchte, Haselnüsse." },
+        { "t": "15:00", "title": "Check-in bei Claudia", "text": "Bricco Cogni 39, Frazione Rivalta — ankommen, Pool testen, Claudias abendliche Weindegustation gehört zum Haus." },
+        { "t": "19:00", "title": "Belvedere & Abendessen", "text": "Zum Sonnenuntergang auf die Piazza Castello — der Belvedere ist der Balkon der Langhe. Danach Tisch bei More e Macine (Via XX Settembre 18, Primi 9–12 €)." }
+      ],
+      "planB": "Stau um Genua? Pause in Asti — Piazza Alfieri, Espresso, und die letzten 40 Minuten rollen von allein."
+    },
+    {
+      "day": 5, "date": "2026-07-07", "title": "Im Königreich des Barolo",
+      "route": "La Morra → Annunziata → Barolo", "km": 15, "drive": "Spazierfahrt", "mezzo": "zu Fuss durch die Reben",
+      "coord": { "lat": 44.6293, "lng": 7.9582 }, "alt": 270,
+      "highlights": [
+        "Cedro del Libano: die «Zeder der Verliebten», 1856 zur Hochzeit gepflanzt — euer Baum",
+        "Ehrlicher Befund: die berühmte Cappella del Barolo ist bis Herbst 2026 wegen Arbeiten zu",
+        "Nachmittags Degustation in Annunziata: Nebbiolo, Barolo — und welche Flasche mit heim darf"
+      ],
+      "stay": { "type": "bnb", "text": "Villa Bricco dei Cogni — abends Grillenzirpen, Pool und ein Glas auf der Terrasse." },
+      "image": {
+        "src": "img/days/day-05.webp",
+        "alt": "Der freistehende Cedro del Libano auf seiner Hügelkuppe zwischen den Weinbergen von La Morra",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Cedro del Libano",
+        "text": "1856 pflanzten Costanzo Falletti und Eulalia Della Chiesa zur Hochzeit eine Libanonzeder auf die Kuppe des Monfalletto — sie steht heute noch, allein vor der Alpenkette. Die «Zeder der Verliebten» liegt praktisch auf dem Weg zwischen eurem B&B und La Morra. Es gibt keinen passenderen Baum für diese Reise.",
+        "facts": [
+          { "k": "Gepflanzt", "v": "1856 · zur Hochzeit" },
+          { "k": "Degustation", "v": "Renato Ratti ab 40 € p. P." },
+          { "k": "Barolo", "v": "100 % Nebbiolo · min. 38 Monate" }
+        ]
+      },
+      "plan": [
+        { "t": "08:30", "title": "Frühstück am Pool", "text": "Piemonteser Frühstück bei Claudia, dann Richtung Annunziata — das Produktionsherz des La-Morra-Barolo." },
+        { "t": "09:30", "title": "Durch die Crus", "text": "Stück des Sentiero del Barolo: Rocche dell'Annunziata, dann zum Cedro del Libano auf der Hügelkuppe — morgens habt ihr ihn für euch." },
+        { "t": "12:00", "title": "Barolo & WiMu", "text": "Das Dorf, das dem Wein den Namen gab. Weinmuseum im Castello Falletti (9 €, täglich), danach leichtes Mittagessen." },
+        { "t": "16:00", "title": "Degustation Renato Ratti", "text": "Reservierte Kellerführung in Annunziata, ab 40 € mit 5 Weinen — kühl, auch wenn draussen 30 Grad sind. Wer fährt, spuckt: 0,5 Promille." },
+        { "t": "20:00", "title": "Osteria Veglio", "text": "Bib Gourmand in Annunziata, Terrasse mit Talblick — Vitello tonnato, Tajarin, und eine Flasche von dem, was ihr nachmittags probiert habt. Reserviert (+39 0173 509341)." }
+      ],
+      "planB": "Achtung Dienstag: Cantina Comunale und Grinzane Cavour sind heute zu — deshalb stehen sie morgen im Plan. Über 33 Grad? Keller und Museum in die Mittagshitze legen, den Cedro in die goldene Stunde."
+    },
+    {
+      "day": 6, "date": "2026-07-08", "title": "Alba, Türme & dolce far niente",
+      "route": "La Morra → Alba → Grinzane Cavour", "km": 30, "drive": "Spazierfahrt", "mezzo": null,
+      "coord": { "lat": 44.7006, "lng": 8.0353 }, "alt": 172,
+      "highlights": [
+        "Alba am Morgen: die Stadt der hundert Türme, Hauptstadt von Haselnuss und Trüffel",
+        "Castello di Grinzane Cavour — UNESCO-Schloss über den Reben (8 €, heute offen)",
+        "Nachmittag: nichts. Das ist der Plan."
+      ],
+      "stay": { "type": "bnb", "text": "Letzte Nacht im B&B — morgen geht es über die Alpen heim." },
+      "image": {
+        "src": "img/days/day-06.webp",
+        "alt": "Das Castello di Grinzane Cavour thront über den Weinbergen der Langhe",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Castello di Grinzane Cavour",
+        "text": "Ein Schloss aus dem 11. Jahrhundert, in dem Camillo Cavour als Bürgermeister wohnte, bevor er Italien einigte. Heute: Enoteca Regionale und der beste Rundblick über die Hügel, die im Herbst die teuersten Pilze der Welt hergeben.",
+        "facts": [
+          { "k": "Alba", "v": "Markt & Altstadt am Morgen" },
+          { "k": "Grinzane Cavour", "v": "UNESCO · Enoteca Regionale" },
+          { "k": "Sommertrüffel", "v": "Saison Juli: Tartufo nero" }
+        ]
+      },
+      "plan": [
+        { "t": "09:00", "title": "Alba", "text": "Parkieren Piazza San Paolo (0.90 €/h), die Kern-Altstadt ist 24/7 kameraüberwachte Fusszone. Via Maestra, Duomo, Espresso auf der Piazza Risorgimento." },
+        { "t": "11:30", "title": "Grinzane Cavour", "text": "Schloss Cavours, Enoteca Regionale (gratis), Blick über die Crus. Auf dem Rückweg in La Morra: Cantina Comunale — über 80 Produzenten unter einem Gewölbe." },
+        { "t": "14:00", "title": "Dolce far niente", "text": "Zurück im B&B: Terrasse, Buch, nichts. Die beste Stunde der Langhe ist die, in der man nichts vorhat." },
+        { "t": "18:30", "title": "Goldene Stunde", "text": "Spazierfahrt Richtung Barbaresco und Neive — das Licht auf den Hügeln ist jetzt Kitsch, aber echter Kitsch." },
+        { "t": "20:30", "title": "Abschiedsessen", "text": "Der grosse Abend: Agnolotti del plin, Brasato al Barolo, Panna cotta — zum Beispiel im Belsit in Langa, dem Nachfolger des legendären Bovio mit derselben Terrasse. Reserviert." }
+      ],
+      "planB": "Lust auf Stadt statt Hügel? Turin ist eine Stunde entfernt — Museo Egizio (online mit Zeitfenster, 18 €) und ein Bicerin im Caffè von 1763. Aber: ZTL Mo–Fr 7:30–10:30, also nach 10:30 ankommen oder direkt ins Parkhaus Vittorio Park."
+    },
+    {
+      "day": 7, "date": "2026-07-09", "title": "La strada di casa",
+      "route": "La Morra → Lago Maggiore → Uster", "km": 450, "drive": "5 h", "mezzo": null,
+      "coord": { "lat": 47.3492, "lng": 8.7208 }, "alt": 463,
+      "highlights": [
+        "Check-out 10:00 — ein letztes Frühstück mit Hügelblick",
+        "Mittagsstopp am Lago Maggiore: Füsse ins Wasser, ein letztes italienisches Mittagessen",
+        "Abends daheim: Flaschen ins Regal, Fotos aufs Sofa, Sand in den Schuhen"
+      ],
+      "stay": { "type": "home", "text": "Daheim in Uster — mit Barolo im Kofferraum und Salz auf der Haut." },
+      "image": {
+        "src": "img/days/day-07.webp",
+        "alt": "Blick über den Lago Maggiore mit Booten und Bergen am Horizont",
+        "credit": "Wikimedia Commons",
+        "source": "https://commons.wikimedia.org"
+      },
+      "peak": {
+        "name": "Ein letztes Mittagessen am See",
+        "text": "Die Route heim führt praktisch am Lago Maggiore vorbei — also: runter von der Autobahn, eine Stunde Hafenpromenade, Pasta mit Seeblick. Italien verabschiedet einen am besten im Sitzen.",
+        "facts": [
+          { "k": "Etappe", "v": "450 km · ~5 h" },
+          { "k": "Stopp", "v": "Lago Maggiore · Mittag" },
+          { "k": "Ankunft", "v": "~18:00 · Uster" }
+        ]
+      },
+      "plan": [
+        { "t": "10:00", "title": "Check-out & Abfahrt", "text": "Kofferraum-Tetris mit Weinkisten. Über Asti und Mailand Richtung Norden." },
+        { "t": "12:30", "title": "Lago Maggiore", "text": "Abstecher an die Promenade — letzter Espresso, letztes Gelato, Füsse ins Seewasser." },
+        { "t": "14:30", "title": "Gotthard", "text": "Donnerstags-Nachmittag Richtung Norden ist meist gnädig. Playlist: die Reise rückwärts." },
+        { "t": "18:00", "title": "Uster", "text": "Ankunft, ausladen, erste Flasche ins Regal — eine bleibt für heute Abend draussen." }
+      ],
+      "planB": "Stau vor dem Gotthard-Nordportal? In Bellinzona pausieren statt im Tunnel stehen — Piazza, Gelato, Castelgrande."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "totalKm": 1300,
+    "driveHours": 14.5,
+    "tollEur": 75,
+    "steps": 382,
+    "legOut": { "label": "Ans Meer — Tag 1", "km": 530, "days": "Gotthard · Mailand · Genua · Litoranea" },
+    "legMid": { "label": "Vom Salz zum Nebbiolo — Tag 4", "km": 280, "days": "Genua · Asti · Alba" },
+    "legBack": { "label": "La strada di casa — Tag 7", "km": 450, "days": "Lago Maggiore · Gotthard" }
+  },
+  "stops": [
+    { "day": 1, "name": "Corniglia", "lat": 44.1184, "lng": 9.6582, "leg": "mare" },
+    { "day": 2, "name": "Vernazza", "lat": 44.1349, "lng": 9.6541, "leg": "mare" },
+    { "day": 2, "name": "Monterosso al Mare", "lat": 44.1454, "lng": 9.6543, "leg": "mare" },
+    { "day": 3, "name": "Riomaggiore", "lat": 44.0997, "lng": 9.7373, "leg": "mare" },
+    { "day": 3, "name": "Manarola", "lat": 44.1069, "lng": 9.7295, "leg": "mare" },
+    { "day": 4, "name": "La Morra", "lat": 44.6396, "lng": 7.9344, "leg": "vino" },
+    { "day": 5, "name": "Barolo", "lat": 44.6111, "lng": 7.9425, "leg": "vino" },
+    { "day": 5, "name": "Annunziata · Cedro del Libano", "lat": 44.6293, "lng": 7.9582, "leg": "vino" },
+    { "day": 6, "name": "Alba", "lat": 44.7006, "lng": 8.0353, "leg": "vino" },
+    { "day": 6, "name": "Grinzane Cavour", "lat": 44.6553, "lng": 8.0081, "leg": "vino" },
+    { "day": 7, "name": "Stresa · Lago Maggiore", "lat": 45.8853, "lng": 8.5273, "leg": "casa" },
+    { "day": 7, "name": "Uster", "lat": 47.3492, "lng": 8.7208, "leg": "casa" }
+  ]
+}

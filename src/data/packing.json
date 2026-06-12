@@ -1,0 +1,62 @@
+{
+  "stand": "2026-06-12",
+  "note": "Ausgelegt auf Anfang Juli: Tag 28–30 °C (Spitzen 35 °C), Meer 24 °C, abends 19–20 °C. Die Valigia bleibt klein — ihr tragt sie 382 Stufen, wenn der Shuttle gerade weg ist.",
+  "categories": [
+    {
+      "id": "dokumente", "name": "Dokumente & Auto", "icon": "doc",
+      "items": [
+        { "id": "id", "label": "ID/Pass + Führerschein (beide!)" },
+        { "id": "vignette", "label": "CH-Vignette geklebt/aktiviert (Gotthard ist gedeckt)" },
+        { "id": "fahrzeugausweis", "label": "Fahrzeugausweis + Grüne Karte (Versicherungsnachweis)" },
+        { "id": "warnweste", "label": "Warnwesten in den Innenraum — nicht in den Kofferraum" },
+        { "id": "unfallprotokoll", "label": "Europäisches Unfallprotokoll (constat amiable)" },
+        { "id": "kreditkarten", "label": "2 Kreditkarten (Maut-Spur Blau) + etwas Bargeld EUR" },
+        { "id": "buchungen", "label": "Airbnb-Adressen offline + Telefonnummern von Cristiana & Claudia" },
+        { "id": "reservationen", "label": "Via dell'Amore-Slots, Degustation, Restaurants — alles vorab gebucht" }
+      ]
+    },
+    {
+      "id": "meer", "name": "Meer & Pool", "icon": "wave",
+      "items": [
+        { "id": "badezeug", "label": "Badehose & Bikini (×2 — eines trocknet immer)" },
+        { "id": "badeschuhe", "label": "Badeschuhe — die Marina di Corniglia ist Fels, nicht Sand" },
+        { "id": "schnorchel", "label": "Schnorchelmaske (das Wasser ist glasklar)" },
+        { "id": "mikrofaser", "label": "Mikrofaser-Badetücher (klein packbar)" },
+        { "id": "drybag", "label": "Kleiner Drybag für Boot & Strand" },
+        { "id": "sonnencreme", "label": "Sonnencreme 50+ & After-Sun — die Riviera brennt" },
+        { "id": "hut", "label": "Sonnenhut/Cap + Sonnenbrille" }
+      ]
+    },
+    {
+      "id": "wandern", "name": "Wege & Reben", "icon": "trail",
+      "items": [
+        { "id": "schuhe", "label": "Turn-/Wanderschuhe mit Profil — Flip-Flops auf dem Sentiero geben Busse" },
+        { "id": "rucksack", "label": "Tagesrucksack mit 2 l Wasser pro Person" },
+        { "id": "merino", "label": "Atmungsaktive Shirts (die Wege sind schattenlos)" },
+        { "id": "windjacke", "label": "Leichte Windjacke fürs Boot am Abend" },
+        { "id": "blasenpflaster", "label": "Blasenpflaster — 382 Stufen sind ein Argument" }
+      ]
+    },
+    {
+      "id": "abende", "name": "Abende & Dorf", "icon": "moon",
+      "items": [
+        { "id": "outfit", "label": "Je 1–2 schöne Abend-Outfits (Osteria Veglio hat eine Terrasse, ihr habt ein Date)" },
+        { "id": "leinen", "label": "Leichte Hose/Kleid für 30-Grad-Abende" },
+        { "id": "schuheabend", "label": "Bequeme schöne Schuhe — Gassen sind Kopfsteinpflaster" },
+        { "id": "pulli", "label": "1 dünner Pulli (B&B-Abende auf 500 m können kühl werden)" }
+      ]
+    },
+    {
+      "id": "tech", "name": "Tech & Kleinkram", "icon": "bolt",
+      "items": [
+        { "id": "adapter", "label": "Steckdosen-Adapter CH→IT (Typ L) — die Schuko-Falle nicht vergessen" },
+        { "id": "powerbank", "label": "Powerbank für lange Strand-/Bootstage" },
+        { "id": "kamera", "label": "Kamera + Ersatzakku (goldene Stunde 20:15–21:08)" },
+        { "id": "offline", "label": "Offline-Karten: Cinque-Terre-Wege + Langhe-Strässchen" },
+        { "id": "kuehltasche", "label": "Kühltasche fürs Auto — Wein & Wasser bei 30 °C im Kofferraum" },
+        { "id": "weinkarton", "label": "Leerer Weinkarton/Luftpolster — die Barolo-Flaschen wollen heil heim" },
+        { "id": "apotheke", "label": "Mini-Apotheke: Pflaster, Schmerzmittel, Mückenschutz, Elektrolyte" }
+      ]
+    }
+  ]
+}

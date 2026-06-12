@@ -1,0 +1,98 @@
+{
+  "stand": "2026-06-12",
+  "topics": [
+    {
+      "code": "ZTL",
+      "name": "Zona a Traffico Limitato",
+      "verdict": "bad",
+      "verdictLabel": "Die Kamera-Falle Nr. 1",
+      "rows": [
+        { "k": "Was", "v": "485 kameraüberwachte Altstadtzonen in Italien — jede Einfahrt ohne Berechtigung wird gefilmt" },
+        { "k": "Busse", "v": "~100 € pro Durchfahrt, Zustellung bis 360 Tage später per Post nach Hause" },
+        { "k": "Auf eurer Route", "v": "La Spezia & Genua: 24/7 · Alba: Altstadt-Fusszone · Turin: Mo–Fr 7:30–10:30" },
+        { "k": "Faustregel", "v": "Nie hinter Einheimischen durch ein «ZTL»-Portal — die dürfen, ihr nicht" }
+      ],
+      "tipp": "Immer Parkhaus oder blaue Zone am Rand, dann zu Fuss. Das Navi in Altstädten auf «kürzeste Route» ist euer Feind.",
+      "source": "comune.torino.it · comune.alba.cn.it · EVZ · Stand 06/2026"
+    },
+    {
+      "code": "€",
+      "name": "Autostrada & Maut",
+      "verdict": "warn",
+      "verdictLabel": "Ticket ziehen, Spur lesen",
+      "rows": [
+        { "k": "System", "v": "Bei der Einfahrt Ticket ziehen (auch bei offener Schranke!), bei der Ausfahrt zahlen" },
+        { "k": "Spurfarben", "v": "Gelb = nur Telepass (nie einfahren!) · Blau = Karte · Weiss = Bargeld/Karte" },
+        { "k": "Free-Flow A33", "v": "Bei Alba: keine Schranke! Kennzeichen wird gefilmt — online zahlen innert 15 Tagen (asticunico.it)" },
+        { "k": "Kosten Rundreise", "v": "~70–80 € Maut Italien gesamt — die CH-Vignette deckt Gotthard & Co." }
+      ],
+      "tipp": "Falsche Spur erwischt? Niemals rückwärtsfahren — Knopf drücken, Beleg nehmen, innert 15 Tagen online nachzahlen, fertig.",
+      "source": "autostrade.it · langhe-experience.it · ADAC · Stand 06/2026"
+    },
+    {
+      "code": "130",
+      "name": "Tempo, Licht & Promille",
+      "verdict": "good",
+      "verdictLabel": "Einfach — wenn man's weiss",
+      "rows": [
+        { "k": "Limits", "v": "Autobahn 130 · Schnellstrasse 110 · ausserorts 90 · innerorts 50 (bei Regen 110/90)" },
+        { "k": "Licht", "v": "Tagsüber Lichtpflicht ausserorts und auf der Autobahn" },
+        { "k": "Blitzer", "v": "Autovelox-Säulen (orange, vorsignalisiert) + Tutor-Abschnittsmessung auf Autobahnen" },
+        { "k": "Promille", "v": "0.5 ‰ — bei den Degustationen in der Langhe: wer fährt, spuckt oder wartet" }
+      ],
+      "tipp": "Warnweste gehört in den Innenraum, nicht in den Kofferraum — wer ausserorts ohne aussteigt, riskiert Busse.",
+      "source": "ADAC Italien · bussgeldkatalog.org · Stand 06/2026"
+    },
+    {
+      "code": "P",
+      "name": "Cinque Terre & das Auto",
+      "verdict": "warn",
+      "verdictLabel": "Hinfahren ja — bewegen nein",
+      "rows": [
+        { "k": "Zufahrt", "v": "Ausfahrt La Spezia (nicht Brugnato!), dann 40 Min. SP370/SP51 — eng, steil, Spitzkehren" },
+        { "k": "Parken Corniglia", "v": "~60 Plätze oberhalb des Dorfs, ~2.50 €/h (~20 €/Tag) · gelb markiert = nur Anwohner" },
+        { "k": "Im Dorf", "v": "Via Fieschi ist Fusszone — Gepäck in Etappen, Laden/Entladen max. 30 Min." },
+        { "k": "Tage 2–3", "v": "Das Auto bleibt stehen. Der Cinque Terre Express fährt alle 20 Minuten" }
+      ],
+      "tipp": "Cristiana fragen, ob zur Wohnung ein Stellplatz gehört — Corniglia ist das autofreundlichste der fünf Dörfer, einige Unterkünfte haben eigene Plätze.",
+      "source": "lecinqueterre.org · cinqueterre-travel.com · Stand 06/2026"
+    }
+  ],
+  "focus": {
+    "title": "Drei Tage ohne Auto — so funktionieren die Cinque Terre",
+    "intro": "Die fünf Dörfer hängen an einer Bahnlinie (alle 20 Minuten ein Zug), einem Bootskurs und einem Wegnetz. Die Cinque Terre Card bündelt alles — und der Status der Wege entscheidet über eure Tage:",
+    "closed": [
+      "Küstenweg Manarola–Corniglia: zu, Wiedereröffnung kaum vor 2028",
+      "Guvano-Strand: Zugang gesperrt, Wege verfallen — streichen",
+      "Cappella del Barolo (Langhe): Renovation bis Herbst 2026",
+      "Boot ab Corniglia: gibt es nicht — als einziges Dorf ohne Anleger"
+    ],
+    "open": [
+      "Corniglia–Vernazza: 3.2 km · ~1.5 h · der Postkartenblick",
+      "Vernazza–Monterosso: 3.3 km · ~1.8 h · anstrengender, lohnt",
+      "Via dell'Amore: offen — nur mit reserviertem 30-Min-Fenster, Einbahn ab Riomaggiore",
+      "Höhenweg über Volastra: gratis, durch die Sciacchetrà-Terrassen, 300 m über dem Meer"
+    ],
+    "cards": "Cinque Terre Card: Trekking ab 7.50 €/Tag · Treno MS (inkl. Zug & Shuttle) ab 19.50 €/Tag — an roten Tagen (Juli-Wochenende!) bis doppelt so teuer",
+    "map": "Live-Status der Wege: cinqueterrehike.com",
+    "source": "Parco Nazionale delle Cinque Terre · Stand 06/2026"
+  },
+  "galateo": [
+    {
+      "title": "Espresso al banco",
+      "text": "An der Bar im Stehen kostet der Caffè ~1.40 €, am Tisch im Touristenort das Doppelte. Cappuccino nach 11 Uhr outet euch als Touristen — macht ihn trotzdem, ihr habt Ferien."
+    },
+    {
+      "title": "Coperto ist kein Beschiss",
+      "text": "2–4 € Gedeck pro Person stehen auf jeder Rechnung — das ist normal und deckt Brot und Tisch. Trinkgeld: aufrunden reicht, 10 % sind schon grosszügig."
+    },
+    {
+      "title": "Reservieren ist Pflicht",
+      "text": "Die guten Osterien haben zwanzig Plätze und zwei Abendservices. Ein Anruf oder WhatsApp am Vortag genügt meist — ohne steht ihr um 20 Uhr vor vollem Haus."
+    },
+    {
+      "title": "Lebt im Süd-Takt",
+      "text": "Früh raus (die Wege gehören euch), mittags Schatten oder Wasser, gegessen wird ab 19:30. Wer den Takt übernimmt, hat die Cinque Terre zweimal täglich fast für sich."
+    }
+  ]
+}

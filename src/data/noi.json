@@ -1,0 +1,48 @@
+{
+  "members": [
+    {
+      "id": "fabio",
+      "name": "Fabio",
+      "role": "Il Pilota",
+      "ressort": "Strasse & Keller",
+      "line": "Fährt, liest Mautspuren wie Speisekarten und glaubt an sehr frühe Abfahrten.",
+      "mandat": "Bringt zwei Menschen — und auf dem Rückweg ein paar Flaschen Barolo — unbeschadet über 1300 Kilometer, einen Pass und vierzig Serpentinen.",
+      "duties": [
+        { "t": "Gotthard-Timing", "d": "Abfahrt 05:30 durchsetzen. Freitag, 3. Juli ist ein roter Tag — wer um 8 am Portal ist, fährt durch; wer um 11 kommt, steht zwei Stunden." },
+        { "t": "Maut & Spuren", "d": "Gelb = Telepass = nie. Blau = Karte = immer. Und die unsichtbare: A33 bei Alba filmt nur das Kennzeichen — online zahlen innert 15 Tagen." },
+        { "t": "Cantina-Logistik", "d": "Degustationen sind reserviert, der Kofferraum hat eine Wein-Ecke mit Kühltasche. Wer fährt, spuckt — 0,5 Promille sind in Italien ernst gemeint." },
+        { "t": "Serpentinen-Dienst", "d": "Die letzten 40 Minuten SP370/SP51 nach Corniglia: eng, steil, Gegenverkehr. Carmen schaut aufs Meer, Fabio auf die Strasse." }
+      ],
+      "prep": [
+        { "task": "Via dell'Amore: zwei Zeitfenster reservieren (viadellamore.info)", "due": "sofort" },
+        { "task": "Degustation Renato Ratti buchen (Storno bis 7 Tage gratis)", "due": "bis 20.06." },
+        { "task": "Vignette kontrolliert, Warnwesten in den Innenraum", "due": "bis 26.06." },
+        { "task": "Offline-Karten: Cinque-Terre-Küste + Langhe-Strässchen", "due": "bis 01.07." }
+      ],
+      "stat": { "label": "Reine Fahrzeit, ganze Reise", "value": "~14.5 h" },
+      "emergency": "Stau, Hitze, Hangry-Alarm an Bord: nächster Autogrill, doppelter Espresso, eine Focaccia zum Teilen. In zwanzig Minuten sieht Italien wieder gut aus."
+    },
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "role": "La Capitana",
+      "ressort": "Tische, Wellen & Timing",
+      "line": "Reserviert die richtigen Tische, kennt die Bootszeiten und entscheidet, wann gebadet wird.",
+      "mandat": "Verwandelt sieben Tage Italien in eine Abfolge richtiger Entscheidungen zur richtigen Stunde — Wanderung vor neun, Wasser um zwölf, Tisch um halb acht.",
+      "duties": [
+        { "t": "Tisch-Diplomatie", "d": "Die guten Osterien haben 20 Plätze und zwei Services: Mananan in Corniglia (19:00!), Veglio in Annunziata, der grosse Abschlussabend. Alles vorab — per WhatsApp geht's am schnellsten." },
+        { "t": "Wellen-Wetterdienst", "d": "Sunset-Boot um 18:30, Sonnenuntergang 21:08. Bei Wellengang entscheidet die Capitana über Plan B: Nessun Dorma, gleiche Aussicht, festerer Boden." },
+        { "t": "Tagesgäste-Umgehung", "d": "Die Massen kommen 10–17 Uhr. Also: Wege am Morgen, Marina am Mittag, Dörfer am Abend — der Süd-Takt ist Chefinnensache." },
+        { "t": "Gelato-Qualitätskontrolle", "d": "Albertos Basilikum-Glace ist Pflichttermin. Danach gilt: kein Gelato unter Hausstandard — und nie aus der Vitrine mit den Bergen aus Neonfarbe." }
+      ],
+      "prep": [
+        { "task": "Mananan (19:00) & Osteria Veglio reservieren", "due": "sofort" },
+        { "task": "Sunset-Bootstour ab Manarola buchen", "due": "bis 20.06." },
+        { "task": "Abschlussabend Tag 6 reservieren (Belsit in Langa?)", "due": "bis 24.06." },
+        { "task": "Badeschuhe für die Marina — Fels, nicht Sand", "due": "bis 01.07." }
+      ],
+      "stat": { "label": "Reservierte Abende", "value": "5 von 6" },
+      "emergency": "Wenn der Plan kippt — Wetter, Wellen, müde Beine: Plan B heisst immer Aperitivo. Terra Rossa oder Piazza Castello, ein Spritz, und das Programm schreibt sich neu."
+    }
+  ]
+}

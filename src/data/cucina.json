@@ -1,0 +1,65 @@
+{
+  "stand": "2026-06-12",
+  "regions": [
+    {
+      "id": "liguria",
+      "title": "Ligurien — die Küche des Meeres",
+      "sub": "Tage 1–3 · Corniglia",
+      "intro": "Steile Terrassen, wenig Platz, viel Geschmack: Liguriens Küche ist Kräuter, Olivenöl, Sardellen — und das beste Basilikum Italiens.",
+      "dishes": [
+        { "name": "Trofie al Pesto", "what": "Das Original mit Basilikum, Pinienkernen, Parmigiano und ligurischem Öl — hier ist Pesto Religion.", "price": "12–16 €" },
+        { "name": "Acciughe di Monterosso", "what": "Die gesalzenen Sardellen, für die Monterosso berühmt ist — als Vorspeise mit Butter und Brot.", "price": "~9 €" },
+        { "name": "Focaccia & Farinata", "what": "Ölglänzendes Fladenbrot und der dünne Kichererbsenfladen aus dem Holzofen — Zvieri der Riviera.", "price": "2–4 €" },
+        { "name": "Muscoli ripieni", "what": "Gefüllte Miesmuscheln nach Spezzina-Art — das Hafengericht des Golfs der Poeten.", "price": "10–14 €" },
+        { "name": "Sciacchetrà", "what": "Der seltene Passito von den Rebterrassen über euren Köpfen — süss, golden, teuer, legendär.", "price": "Glas 8–12 €" }
+      ]
+    },
+    {
+      "id": "piemonte",
+      "title": "Piemont — die Küche des Hofes",
+      "sub": "Tage 4–6 · La Morra",
+      "intro": "Savoyer Eleganz trifft Bauernhaus: Kalb, Eigelb, Haselnuss, Trüffel. Die Langhe gelten als eine der grossen Essregionen Europas.",
+      "dishes": [
+        { "name": "Vitello tonnato", "what": "Hauchdünnes Kalb unter Thunfisch-Kapern-Crème — geboren am Savoyer Hof, perfekt bei 30 Grad.", "price": "10–14 €" },
+        { "name": "Agnolotti del plin", "what": "Die gezwickten Ravioli («plin» = Kniff) mit Braten-Sugo oder Salbeibutter.", "price": "10–14 €" },
+        { "name": "Tajarin", "what": "Feinste Eiernudeln — traditionell mit bis zu 30 Eigelb pro Kilo Mehl. Mit Butter, Salbei oder Trüffel.", "price": "10–15 €" },
+        { "name": "Carne cruda di Fassona", "what": "Handgehacktes Tatar vom piemontesischen Fassona-Rind, nur Öl, Salz, Zitrone.", "price": "12–16 €" },
+        { "name": "Panna cotta & Nocciola", "what": "Der Dessert-Klassiker — und alles aus der Tonda Gentile: Ferrero wurde 1942 in Alba geboren.", "price": "5–8 €" }
+      ]
+    }
+  ],
+  "vini": {
+    "intro": "Zwei Welten in einer Woche: salzige Weissweine von Meeresterrassen, dann der König der italienischen Rotweine. Kleine Weinschule für unterwegs:",
+    "rows": [
+      { "name": "Cinque Terre DOC", "type": "Weiss · Bosco, Albarola, Vermentino", "note": "Salzig-frisch, von den Terrassen über dem Meer — zum Fisch, gut gekühlt." },
+      { "name": "Sciacchetrà DOC", "type": "Passito · getrocknete Trauben", "note": "Liguriens flüssiges Gold, nur ~5000 Flaschen/Jahr. Zum Dessert oder als Andenken." },
+      { "name": "Barolo DOCG", "type": "Rot · 100 % Nebbiolo", "note": "Min. 38 Monate Ausbau, 181 benannte Lagen (MGA). La Morra steht mittendrin — Brunate, Cerequio, Rocche dell'Annunziata." },
+      { "name": "Barbaresco DOCG", "type": "Rot · 100 % Nebbiolo", "note": "Der elegante Bruder des Barolo, eine Hügelkette weiter — Ziel der goldenen Stunde an Tag 6." },
+      { "name": "Barbera & Dolcetto", "type": "Rot · Alltag", "note": "Was die Winzer selbst trinken: saftig, günstig, zu allem. Im Glas ab 4 €." },
+      { "name": "Moscato d'Asti", "type": "Süss · leicht perlend", "note": "5.5 % Alkohol, Sommerabend-tauglich — der unterschätzte Abschluss." }
+    ]
+  },
+  "aperitivo": {
+    "intro": "Der Aperitivo ist eine Turiner Erfindung: Antonio Benedetto Carpano kreierte 1786 den Vermouth — seither ist 18 bis 20 Uhr heilige Zeit.",
+    "facts": [
+      { "name": "Wo am Meer", "text": "Terra Rossa in Corniglia (8 Terrassentische!) oder Nessun Dorma in Manarola — Limoncino-Spritz ~8 €, Blick inklusive." },
+      { "name": "Wo im Wein", "text": "Piazza Castello in La Morra zur blauen Stunde — oder gleich bei Claudia: die abendliche Degustation gehört zum B&B." },
+      { "name": "Was bestellen", "text": "Spritz, Vermouth di Torino auf Eis mit Orange, oder ein Glas Arneis. Dazu kommen immer Häppchen — das ist der Deal." }
+    ]
+  },
+  "tartufo": {
+    "title": "Die Trüffel-Wahrheit im Juli",
+    "text": "Der weisse Alba-Trüffel hat im Sommer keine Saison (Oktober–Januar) — was im Juli als «Trüffel» auf der Karte steht, ist Tartufo nero estivo, der mildere Sommertrüffel. Der ist echt und gut. Wer das Ritual will: Trüffelsuche mit Trifulau und Hund in den Wäldern der Langa, 70–140 € pro Person — der Sommertrüffel darf mit heim.",
+    "source": "albaroyaltruffles.com · trufflehuntingalba.com · Stand 06/2026"
+  },
+  "adressen": [
+    { "place": "Corniglia", "name": "Osteria A Cantina de Mananan", "why": "Trofie al Pesto in einer 20-Plätze-Osteria, Via Fieschi 117", "note": "Zwei Services 19:00 & 21:00 — reservieren: +39 0187 821166" },
+    { "place": "Corniglia", "name": "Terra Rossa Winebar", "why": "Ligurische Weine, Taglieri & Sciacchetrà über dem Meer", "note": "Nur 8 Aussentische — reservieren: +39 334 8138674" },
+    { "place": "Corniglia", "name": "Alberto Gelateria", "why": "Basilikum-Glace aus eigenem Garten & Miele di Corniglia", "note": "Via Fieschi 74 · ~4 € für 3 Sorten" },
+    { "place": "Manarola", "name": "Nessun Dorma", "why": "Die Kult-Aperitivo-Terrasse mit dem Manarola-Blick", "note": "Kein Znacht — Bruschette, Taglieri, Spritz" },
+    { "place": "La Morra", "name": "Osteria More e Macine", "why": "Die ehrliche Dorf-Osteria: Primi 9–12 €, Fassona ~15 €", "note": "Via XX Settembre 18 · +39 0173 500395" },
+    { "place": "Annunziata", "name": "Osteria Veglio", "why": "Bib Gourmand mit Terrasse überm Tal — euer nächstes Top-Lokal", "note": "Reservieren: +39 0173 509341" },
+    { "place": "La Morra", "name": "Belsit in Langa", "why": "Der Nachfolger des legendären Bovio — gleiche Terrasse, neuer Glanz (Roberto Conterno)", "note": "Für den grossen Abschiedsabend — früh reservieren" },
+    { "place": "La Morra", "name": "Cantina Comunale", "why": "Über 80 La-Morra-Produzenten degustieren & kaufen", "note": "Via Carlo Alberto 2 · Dienstag zu!" }
+  ]
+}

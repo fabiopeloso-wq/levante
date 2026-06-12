@@ -1,0 +1,51 @@
+{
+  "stand": "2026-06-12",
+  "rates": { "EUR": 0.92 },
+  "defaults": {
+    "persons": 2,
+    "days": 7,
+    "fuelPriceEur": 1.8,
+    "consumptionPetrol": 7.5,
+    "totalKm": 1300,
+    "tollEur": 75,
+    "parkingEur": 70,
+    "foodPerDayPerPersonEur": 65,
+    "miscEur": 90,
+    "reservePct": 10
+  },
+  "assumptions": [
+    { "key": "fuelPriceEur", "source": "Italien «fai da te» ø 1.79 €/l, Autobahn 2.01 €/l, CH 1.90 CHF/l — Mischpreis (globalpetrolprices.com & suedtirol.de, Stand 06/2026)" },
+    { "key": "consumptionPetrol", "source": "Stelvio 2.0 Benzin: ~7–8 l/100 km gemischt Autobahn/Serpentinen" },
+    { "key": "totalKm", "source": "530 + 280 + 450 km Etappen + ~40 km lokal in den Langhe" },
+    { "key": "tollEur", "source": "Maut Italien: Etappe 1 ~30 €, Etappe 2 ~24 €, Etappe 3 ~20 € — inkl. A33-Free-Flow-Kleinbeträge (autostrade.it, Stand 06/2026)" },
+    { "key": "parkingEur", "source": "Corniglia ~20 €/Tag × 3 Tage + Alba blaue Zone (0.90 €/h, Tagesmax 9.60 €)" },
+    { "key": "foodPerDayPerPersonEur", "source": "Frühstück im B&B inklusive · Mittag 12–18 € · Abendessen 30–45 € + Coperto 2–4 € (Numbeo & Restaurant-Guides, Stand 06/2026)" },
+    { "key": "miscEur", "source": "Strandliegen Fegina (~28 €), Shuttle, Espressi (1.40 € al banco), Gelati (3.50–4.50 €), Kleinkram" }
+  ],
+  "esperienze": [
+    { "id": "card", "name": "Cinque Terre Card Treno · 2 Tage · 2 Pers.", "chf": 95, "on": true, "note": "Sa/So sind «rote Tage» — Tageskarte bis 32.50 € p. P.; deckt Zug, Wege & Corniglia-Shuttle." },
+    { "id": "amore", "name": "Via dell'Amore · 2 Tickets", "chf": 20, "on": true, "note": "~10 € p. P., Zeitfenster über viadellamore.info reservieren — Pflicht, sonst kein Einlass." },
+    { "id": "boat", "name": "Sunset-Bootstour mit Aperitivo", "chf": 222, "on": true, "note": "2 × 111 Fr. (Airbnb-Erlebnis ab Manarola) — Alternativ: Linienboot-Tageskarte 42 € p. P." },
+    { "id": "degust", "name": "Degustation Renato Ratti · 2 Pers.", "chf": 80, "on": true, "note": "Ab 40 € p. P. mit 5 Weinen, Annunziata — vorab online buchen, Storno bis 7 Tage gratis." },
+    { "id": "musei", "name": "WiMu + Grinzane Cavour · 2 Pers.", "chf": 32, "on": true, "note": "Weinmuseum 9 € + Schloss 8 € pro Person — Grinzane dienstags zu." },
+    { "id": "pesto", "name": "Pesto-Kurs Riomaggiore", "chf": 92, "on": false, "note": "2 × 46 Fr. (Airbnb-Erlebnis) — Basilikum-Diplom inklusive." },
+    { "id": "tartufo", "name": "Trüffelsuche mit Hund", "chf": 148, "on": false, "note": "2 × ~74 Fr. — im Juli zählt der Sommertrüffel (Tartufo nero estivo)." },
+    { "id": "portovenere", "name": "Boots-Tageskarte Portovenere", "chf": 77, "on": false, "note": "42 € p. P. Tageskarte / 28 € ab 14 Uhr — ab Vernazza oder Manarola, Corniglia hat keinen Anleger." }
+  ],
+  "fines": {
+    "title": "Was Bussen kosten würden",
+    "limits": "130 / 110 / 90 / 50 km/h — bei Regen 110 / 90",
+    "rows": [
+      { "over": "+1–10 km/h", "fine": "42–173 €", "chf": "≈ 40–160" },
+      { "over": "+10–40 km/h", "fine": "173–694 €", "chf": "≈ 160–640" },
+      { "over": "ZTL-Durchfahrt", "fine": "~100 € pro Kamera", "chf": "≈ 95" },
+      { "over": "Nachtzuschlag 22–7 Uhr", "fine": "+1/3 auf Tempobussen", "chf": "—" }
+    ],
+    "note": "Italienische Bussen erreichen CH-Halter per Post (bis 360 Tage später), vollstreckt werden sie in der Schweiz nicht — aber bei der nächsten Italienreise wartet die Rechnung. Frühzahler-Rabatt: −30 % innert 5 Tagen."
+  },
+  "savings": {
+    "title": "Der Spar-Hebel",
+    "text": "Tanken in Italien abseits der Autobahn («fai da te», ~1.79 €/l ≈ 1.65 CHF) schlägt die Schweizer Säule (1.90 CHF) und den Autogrill (2.01 €) deutlich. Espresso al banco statt am Aussichts-Tisch. Treno-Card nur an echten Zugtagen kaufen — am Ankunftstag reicht das Parkticket.",
+    "beerFact": "«Servito» statt «fai da te» an der Tankstelle kostet bis 20 Cent pro Liter mehr — die teuerste Bequemlichkeit Italiens."
+  }
+}

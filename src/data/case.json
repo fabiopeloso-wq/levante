@@ -1,0 +1,42 @@
+{
+  "stand": "2026-06-12",
+  "stays": [
+    {
+      "id": "corniglia",
+      "region": "Cinque Terre · Ligurien",
+      "nights": "3 Nächte · Fr 03. – Mo 06.07.",
+      "title": "Die Wohnung über dem Meer",
+      "host": "Cristiana",
+      "address": "Via Serra 28, 2. Stock · 19018 Corniglia",
+      "checkin": "Check-in ab 15:00",
+      "checkout": "Check-out bis 10:00",
+      "coord": { "lat": 44.1184, "lng": 9.6582 },
+      "facts": [
+        { "k": "Lage", "v": "Oberes Dorf, Fusszone — 100 m über dem Meer" },
+        { "k": "Parken", "v": "Parkplatz oberhalb des Dorfs (~20 €/Tag) — Cristiana nach Stellplatz fragen" },
+        { "k": "Bahnhof", "v": "382 Stufen runter — oder Shuttle (mit Card gratis)" }
+      ],
+      "note": "Corniglia ist das einzige Dorf ohne Hafen und mit Treppen-Filter — heisst: abends, wenn die Tagesgäste weg sind, gehört es den Bewohnern. Und euch.",
+      "images": ["img/case/corniglia-1.jpg", "img/case/corniglia-2.jpg", "img/case/corniglia-3.jpg"]
+    },
+    {
+      "id": "lamorra",
+      "region": "Langhe · Piemont",
+      "nights": "3 Nächte · Mo 06. – Do 09.07.",
+      "title": "Das B&B zwischen den Rebzeilen",
+      "host": "Claudia",
+      "address": "Villa Bricco dei Cogni · Località Bricco Cogni 39, Frazione Rivalta · 12064 La Morra",
+      "checkin": "Check-in ab 15:00",
+      "checkout": "Check-out bis 10:00",
+      "coord": { "lat": 44.6593, "lng": 7.9292 },
+      "facts": [
+        { "k": "Haus", "v": "Panoramapool mit Blick über die Reben, Garten, Frühstück am Pool" },
+        { "k": "Abends", "v": "Weindegustation mit lokalen Produkten gehört zum Haus" },
+        { "k": "Umgebung", "v": "Annunziata, Cedro del Libano & die Crus praktisch vor der Tür" }
+      ],
+      "note": "9.8 von 10 auf Booking, Superhost auf Airbnb — Claudia weiss, warum. Das Auto parkiert am Haus; La Morra ist ein paar Fahrminuten den Hügel hoch.",
+      "images": ["img/case/lamorra-1.jpg", "img/case/lamorra-2.jpg", "img/case/lamorra-3.jpg"]
+    }
+  ],
+  "fotoHinweis": "Eure Airbnb-Wohnungsfotos gehören hier rein: Dateien nach public/img/case/ legen (corniglia-1.jpg … lamorra-3.jpg) — die Karten zeigen sie automatisch."
+}
