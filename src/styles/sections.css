@@ -414,6 +414,13 @@
   .route__map { height: 440px; }
   .route__stats { grid-template-columns: repeat(2, 1fr); }
 }
+@media (max-width: 540px) {
+  /* Vier Toggle-Knöpfe müssen auf eine Zeile passen */
+  .route__toggle button { font-size: 0.58rem; padding: 0.45rem 0.55rem; letter-spacing: 0.05em; white-space: nowrap; }
+  .route__map { height: 380px; }
+  .route__panel { padding: 1.4rem 1.2rem; }
+  .route__panel-stats { gap: 1.1rem; flex-wrap: wrap; }
+}
 
 /* ============ 7 GIORNI — CARTOLINE ============ */
 .days { overflow: clip; }
@@ -647,6 +654,8 @@
 
 /* ============ CUCINA ============ */
 .cucina__grid { display: grid; gap: 1.4rem; }
+/* Grid-Kinder dürfen schrumpfen — sonst sprengt die Weinschule-Tabelle das Layout auf Mobile */
+.cucina__grid > *, .cucina__regions > *, .cucina__row2 > * { min-width: 0; }
 .cucina__regions { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
 .cucina__panel {
   border: 1px solid var(--linea);
@@ -685,6 +694,15 @@
 }
 .vini__table td { padding: 0.7rem 0.8rem 0.7rem 0; border-bottom: 1px solid color-mix(in srgb, var(--linea) 55%, transparent); color: var(--inchiostro-dim); vertical-align: top; }
 .vini__table td.mono-cell { font-family: var(--font-mono); font-size: 0.78rem; color: var(--barolo); white-space: nowrap; }
+/* Mobile: Tabelle wird zu gestapelten Karten statt seitlich zu scrollen */
+@media (max-width: 640px) {
+  .vini__table { min-width: 0; }
+  .vini__table thead { display: none; }
+  .vini__table tr { display: block; padding: 0.75rem 0; border-bottom: 1px dashed var(--linea); }
+  .vini__table tr:last-child { border-bottom: none; }
+  .vini__table td { display: block; padding: 0.1rem 0; border-bottom: none; }
+  .vini__table td.mono-cell { white-space: normal; font-size: 0.82rem; }
+}
 
 .cucina__row2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.4rem; }
 .cucina__apero { display: grid; gap: 0.9rem; margin-top: 1.2rem; }
@@ -797,5 +815,6 @@
 @media (max-width: 860px) {
   .casa-card, .casa-card--lamorra { grid-template-columns: 1fr; }
   .casa-card--lamorra .casa-card__photos { order: 0; }
-  .casa-card__photos { min-height: 0; }
+  .casa-card__photos { min-height: 0; padding-block: 0.6rem; }
+  .casa-card__photo { width: 36%; }
 }

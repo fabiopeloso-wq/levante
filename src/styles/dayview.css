@@ -34,8 +34,9 @@
   width: 42px; height: 42px;
   display: grid; place-items: center;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--carta-card) 78%, transparent);
-  border: 1px solid var(--linea);
+  background: color-mix(in srgb, var(--carta-card) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--inchiostro-dim) 45%, transparent);
+  box-shadow: 0 2px 12px rgba(43, 24, 29, 0.22);
   backdrop-filter: blur(6px);
   transition: border-color 0.25s, transform 0.25s;
 }
@@ -68,7 +69,12 @@
   text-shadow: 0 2px 18px rgba(43, 24, 29, 0.35);
 }
 
-.dayview__head { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 0 clamp(1.3rem, 3.5vw, 2.4rem) 0.6rem; }
+.dayview__head {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
+  padding: 0 clamp(1.3rem, 3.5vw, 2.4rem) 0.6rem;
+  /* Lesbarkeit, falls das Foto unten hell bleibt */
+  text-shadow: 0 1px 14px color-mix(in srgb, var(--carta-card) 85%, transparent);
+}
 .dayview__eyebrow { color: var(--terracotta); margin-bottom: 0.45rem; }
 .dayview__title {
   font-family: var(--font-display);

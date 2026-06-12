@@ -156,6 +156,11 @@
 @media (max-width: 640px) {
   .budget__fines td:last-child { white-space: normal; }
 }
+@media (max-width: 420px) {
+  /* Zwei Zahlenfelder nebeneinander werden zu eng — stapeln */
+  .field--row { grid-template-columns: 1fr; }
+  .budget__totals { gap: 1.4rem; }
+}
 
 /* ============ VALIGIA ============ */
 .packing__bar {
