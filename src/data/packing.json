@@ -1,62 +1,179 @@
 {
-  "stand": "2026-06-12",
+  "stand": "2026-06-30",
   "note": "Ausgelegt auf Anfang Juli: Tag 28–30 °C (Spitzen 35 °C), Meer 24 °C, abends 19–20 °C. Die Valigia bleibt klein — ihr tragt sie 382 Stufen, wenn der Shuttle gerade weg ist.",
-  "categories": [
+  "persons": [
     {
-      "id": "dokumente", "name": "Dokumente & Auto", "icon": "doc",
-      "items": [
-        { "id": "id", "label": "ID/Pass + Führerschein (beide!)" },
-        { "id": "vignette", "label": "CH-Vignette geklebt/aktiviert (Gotthard ist gedeckt)" },
-        { "id": "fahrzeugausweis", "label": "Fahrzeugausweis + Grüne Karte (Versicherungsnachweis)" },
-        { "id": "warnweste", "label": "Warnwesten in den Innenraum — nicht in den Kofferraum" },
-        { "id": "unfallprotokoll", "label": "Europäisches Unfallprotokoll (constat amiable)" },
-        { "id": "kreditkarten", "label": "2 Kreditkarten (Maut-Spur Blau) + etwas Bargeld EUR" },
-        { "id": "buchungen", "label": "Airbnb-Adressen offline + Telefonnummern von Cristiana & Claudia" },
-        { "id": "reservationen", "label": "Via dell'Amore-Slots, Degustation, Restaurants — alles vorab gebucht" }
+      "id": "fabio",
+      "name": "Fabio",
+      "subtitle": "Il Pilota",
+      "categories": [
+        {
+          "id": "kleidung", "name": "Kleidung",
+          "items": [
+            { "id": "tshirts", "label": "3–4 T-Shirts (atmungsaktiv, schnelltrocknend)" },
+            { "id": "shorts", "label": "2 kurze Hosen (1 sportlich, 1 schick)" },
+            { "id": "leinenhose", "label": "1 leichte lange Hose (Leinenmix, für Osterien am Abend)" },
+            { "id": "hemd", "label": "1 Kurzarm-Hemd oder Poloshirt fürs Abendessen" },
+            { "id": "pulli", "label": "1 dünner Pulli (Langhe-Abende auf 500 m können kühl werden)" },
+            { "id": "unterwaesche", "label": "7× Unterwäsche + Socken" },
+            { "id": "badehose", "label": "2 Badehosen (eine trocknet immer)" },
+            { "id": "schlafshort", "label": "Schlafshort" }
+          ]
+        },
+        {
+          "id": "schuhe", "name": "Schuhe",
+          "items": [
+            { "id": "wanderschuhe", "label": "Turn-/Wanderschuhe mit Profil (Sentiero ist Pflicht, Flip-Flops geben Busse)" },
+            { "id": "abendschuhe", "label": "Bequeme schöne Schuhe (Kopfsteinpflaster!)" },
+            { "id": "badeschuhe", "label": "Badeschuhe (Marina di Corniglia ist Fels, nicht Sand)" },
+            { "id": "sandalen", "label": "Sandalen/Flip-Flops fürs Dorf & den Pool" }
+          ]
+        },
+        {
+          "id": "pilota", "name": "Pilota-Pflicht",
+          "items": [
+            { "id": "fuehrerschein", "label": "Führerschein + ID/Pass (beide!)" },
+            { "id": "fahrzeugausweis", "label": "Fahrzeugausweis + Grüne Karte (Versicherungsnachweis)" },
+            { "id": "vignette", "label": "CH-Vignette geklebt/aktiviert" },
+            { "id": "warnweste", "label": "Warnwesten in den Innenraum — nicht in den Kofferraum" },
+            { "id": "unfallprotokoll", "label": "Europäisches Unfallprotokoll (constat amiable)" },
+            { "id": "sonnenbrille-fahren", "label": "Sonnenbrille zum Fahren (Serpentinen nachmittags blenden)" },
+            { "id": "offlinekarten", "label": "Offline-Karten geladen: Cinque-Terre-Wege + Langhe-Strässchen" }
+          ]
+        },
+        {
+          "id": "pflege", "name": "Pflege & Apotheke",
+          "items": [
+            { "id": "sonnencreme", "label": "Sonnencreme 50+ (die Riviera brennt)" },
+            { "id": "aftersun", "label": "After-Sun / Aloe" },
+            { "id": "zahnbuerste", "label": "Zahnbürste + Zahnpasta" },
+            { "id": "deo", "label": "Deo + Duschgel" },
+            { "id": "rasierer", "label": "Rasierer" },
+            { "id": "schmerzmittel", "label": "Schmerzmittel (Ibuprofen/Paracetamol)" },
+            { "id": "mueckenschutz", "label": "Mückenschutz (Langhe-Abende im Rebberg)" },
+            { "id": "blasenpflaster", "label": "Blasenpflaster — 382 Stufen sind ein Argument" },
+            { "id": "elektrolyte", "label": "Elektrolyte (30 °C + Wanderung = Pflicht)" }
+          ]
+        },
+        {
+          "id": "tech", "name": "Tech",
+          "items": [
+            { "id": "handy", "label": "Handy + Ladekabel" },
+            { "id": "powerbank", "label": "Powerbank (lange Strand-/Bootstage)" },
+            { "id": "kamera", "label": "Kamera + Ersatzakku (goldene Stunde 20:15–21:08)" },
+            { "id": "adapter", "label": "Steckdosen-Adapter CH→IT (Typ L)" },
+            { "id": "kopfhoerer", "label": "Kopfhörer (Playlist für 14.5 h Fahrzeit)" }
+          ]
+        }
       ]
     },
     {
-      "id": "meer", "name": "Meer & Pool", "icon": "wave",
-      "items": [
-        { "id": "badezeug", "label": "Badehose & Bikini (×2 — eines trocknet immer)" },
-        { "id": "badeschuhe", "label": "Badeschuhe — die Marina di Corniglia ist Fels, nicht Sand" },
-        { "id": "schnorchel", "label": "Schnorchelmaske (das Wasser ist glasklar)" },
-        { "id": "mikrofaser", "label": "Mikrofaser-Badetücher (klein packbar)" },
-        { "id": "drybag", "label": "Kleiner Drybag für Boot & Strand" },
-        { "id": "sonnencreme", "label": "Sonnencreme 50+ & After-Sun — die Riviera brennt" },
-        { "id": "hut", "label": "Sonnenhut/Cap + Sonnenbrille" }
-      ]
-    },
-    {
-      "id": "wandern", "name": "Wege & Reben", "icon": "trail",
-      "items": [
-        { "id": "schuhe", "label": "Turn-/Wanderschuhe mit Profil — Flip-Flops auf dem Sentiero geben Busse" },
-        { "id": "rucksack", "label": "Tagesrucksack mit 2 l Wasser pro Person" },
-        { "id": "merino", "label": "Atmungsaktive Shirts (die Wege sind schattenlos)" },
-        { "id": "windjacke", "label": "Leichte Windjacke fürs Boot am Abend" },
-        { "id": "blasenpflaster", "label": "Blasenpflaster — 382 Stufen sind ein Argument" }
-      ]
-    },
-    {
-      "id": "abende", "name": "Abende & Dorf", "icon": "moon",
-      "items": [
-        { "id": "outfit", "label": "Je 1–2 schöne Abend-Outfits (Osteria Veglio hat eine Terrasse, ihr habt ein Date)" },
-        { "id": "leinen", "label": "Leichte Hose/Kleid für 30-Grad-Abende" },
-        { "id": "schuheabend", "label": "Bequeme schöne Schuhe — Gassen sind Kopfsteinpflaster" },
-        { "id": "pulli", "label": "1 dünner Pulli (B&B-Abende auf 500 m können kühl werden)" }
-      ]
-    },
-    {
-      "id": "tech", "name": "Tech & Kleinkram", "icon": "bolt",
-      "items": [
-        { "id": "adapter", "label": "Steckdosen-Adapter CH→IT (Typ L) — die Schuko-Falle nicht vergessen" },
-        { "id": "powerbank", "label": "Powerbank für lange Strand-/Bootstage" },
-        { "id": "kamera", "label": "Kamera + Ersatzakku (goldene Stunde 20:15–21:08)" },
-        { "id": "offline", "label": "Offline-Karten: Cinque-Terre-Wege + Langhe-Strässchen" },
-        { "id": "kuehltasche", "label": "Kühltasche fürs Auto — Wein & Wasser bei 30 °C im Kofferraum" },
-        { "id": "weinkarton", "label": "Leerer Weinkarton/Luftpolster — die Barolo-Flaschen wollen heil heim" },
-        { "id": "apotheke", "label": "Mini-Apotheke: Pflaster, Schmerzmittel, Mückenschutz, Elektrolyte" }
+      "id": "carmen",
+      "name": "Carmen",
+      "subtitle": "La Capitana",
+      "categories": [
+        {
+          "id": "kleidung", "name": "Kleidung",
+          "items": [
+            { "id": "tops", "label": "3–4 Tops/T-Shirts (leicht, luftig)" },
+            { "id": "shorts", "label": "2 kurze Hosen / Röcke" },
+            { "id": "kleid-tag", "label": "1 leichtes Tageskleid (Dorf & Markt)" },
+            { "id": "kleid-abend", "label": "1–2 Abendkleider/-outfits (Osteria Veglio hat eine Terrasse — ihr habt ein Date)" },
+            { "id": "leinenhose", "label": "1 leichte lange Hose für 30-Grad-Abende" },
+            { "id": "cardigan", "label": "1 dünner Cardigan/Pulli (B&B auf 500 m, Bootsabend)" },
+            { "id": "unterwaesche", "label": "7× Unterwäsche" },
+            { "id": "bikini", "label": "2 Bikinis/Badeanzüge (einer trocknet immer)" },
+            { "id": "schlafzeug", "label": "Schlafshirt/-short" }
+          ]
+        },
+        {
+          "id": "schuhe", "name": "Schuhe",
+          "items": [
+            { "id": "wanderschuhe", "label": "Sportschuhe/Wanderschuhe mit Profil (Sentiero-Pflicht!)" },
+            { "id": "abendschuhe", "label": "Schöne bequeme Schuhe (Kopfsteinpflaster-fest)" },
+            { "id": "badeschuhe", "label": "Badeschuhe (Marina di Corniglia = Fels)" },
+            { "id": "sandalen", "label": "Sandalen fürs Dorf & den Pool" }
+          ]
+        },
+        {
+          "id": "capitana", "name": "Capitana-Pflicht",
+          "items": [
+            { "id": "id", "label": "ID/Pass" },
+            { "id": "reservationen", "label": "Alle Reservationen offline: Mananan, Veglio, Belsit, Boot" },
+            { "id": "nummern", "label": "Telefonnummern von Cristiana & Claudia griffbereit" },
+            { "id": "viamore", "label": "Via dell'Amore Zeitfenster-Tickets" },
+            { "id": "cinquecard", "label": "Cinque Terre Card vorab kaufen (spart Schlange)" }
+          ]
+        },
+        {
+          "id": "pflege", "name": "Pflege & Beauty",
+          "items": [
+            { "id": "sonnencreme", "label": "Sonnencreme 50+ (Gesicht + Körper)" },
+            { "id": "aftersun", "label": "After-Sun / Aloe" },
+            { "id": "zahnbuerste", "label": "Zahnbürste + Zahnpasta" },
+            { "id": "skincare", "label": "Skincare-Basics (Reinigung, Feuchtigkeitspflege)" },
+            { "id": "haargummi", "label": "Haargummis/Klammern (Wind auf dem Boot!)" },
+            { "id": "deo", "label": "Deo + Duschgel + Shampoo" },
+            { "id": "mueckenschutz", "label": "Mückenschutz" },
+            { "id": "blasenpflaster", "label": "Blasenpflaster" },
+            { "id": "schmerzmittel", "label": "Schmerzmittel" },
+            { "id": "lippenpflege", "label": "Lippenpflege mit LSF" }
+          ]
+        },
+        {
+          "id": "tech", "name": "Tech",
+          "items": [
+            { "id": "handy", "label": "Handy + Ladekabel" },
+            { "id": "powerbank", "label": "Powerbank" },
+            { "id": "adapter", "label": "Steckdosen-Adapter CH→IT (Typ L)" },
+            { "id": "kopfhoerer", "label": "Kopfhörer" }
+          ]
+        }
       ]
     }
-  ]
+  ],
+  "shared": {
+    "id": "gemeinsam",
+    "name": "Gemeinsam",
+    "subtitle": "Für beide",
+    "categories": [
+      {
+        "id": "auto", "name": "Auto & Unterwegs",
+        "items": [
+          { "id": "kreditkarten", "label": "2 Kreditkarten (Maut-Spur Blau) + etwas Bargeld EUR" },
+          { "id": "kuehltasche", "label": "Kühltasche fürs Auto — Wein & Wasser bei 30 °C im Kofferraum" },
+          { "id": "weinkarton", "label": "Leerer Weinkarton/Luftpolster — die Barolo-Flaschen wollen heil heim" },
+          { "id": "wasserflaschen", "label": "2× Trinkflaschen (2 l pro Person auf den Wanderungen)" },
+          { "id": "thermos", "label": "Thermoskanne (Kaffee für die 05:30-Abfahrt)" }
+        ]
+      },
+      {
+        "id": "strand", "name": "Meer & Strand",
+        "items": [
+          { "id": "mikrofaser", "label": "2 Mikrofaser-Badetücher (klein packbar)" },
+          { "id": "schnorchel", "label": "Schnorchelmaske (das Wasser ist glasklar)" },
+          { "id": "drybag", "label": "Kleiner Drybag für Boot & Strand" },
+          { "id": "sonnenhut", "label": "Sonnenhüte / Caps" }
+        ]
+      },
+      {
+        "id": "wandern", "name": "Wege & Reben",
+        "items": [
+          { "id": "rucksack", "label": "Tagesrucksack" },
+          { "id": "windjacke", "label": "Leichte Windjacke (Boot am Abend, evtl. Regen)" },
+          { "id": "regenschutz", "label": "Kompakt-Regenschirm (Ligurische Gewitter sind kurz aber heftig)" }
+        ]
+      },
+      {
+        "id": "diverses", "name": "Diverses",
+        "items": [
+          { "id": "buchungen", "label": "Alle Buchungsbestätigungen offline (Airbnb, Boot, Restaurants)" },
+          { "id": "apotheke", "label": "Mini-Apotheke: Pflaster, Desinfektionsspray, Durchfallmittel" },
+          { "id": "beutel", "label": "Ziplock-Beutel (nasse Badesachen, schmutzige Wäsche)" },
+          { "id": "reiseadapter2", "label": "Zweiter Adapter CH→IT (einer pro Unterkunft = weniger Umstecken)" },
+          { "id": "sonnenbrillen", "label": "Sonnenbrillen (Meer + Serpentinen)" }
+        ]
+      }
+    ]
+  }
 }

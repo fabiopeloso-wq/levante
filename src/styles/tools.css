@@ -163,6 +163,52 @@
 }
 
 /* ============ VALIGIA ============ */
+.packing__tabs {
+  display: flex; gap: 0; margin-bottom: 1.6rem;
+  border-bottom: 2px solid var(--linea);
+}
+.packing__tab {
+  flex: 1;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem 0.75rem;
+  border: 1px solid var(--linea);
+  border-bottom: none;
+  margin-bottom: -2px;
+  background: var(--carta-deep);
+  color: var(--inchiostro-dim);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.packing__tab + .packing__tab { border-left: none; }
+.packing__tab:hover { background: var(--carta-card); color: var(--inchiostro); }
+.packing__tab.is-active {
+  background: var(--carta-card);
+  color: var(--inchiostro);
+  border-bottom: 2px solid var(--carta-card);
+}
+.packing__tab-name {
+  font-family: var(--font-display);
+  font-weight: 640;
+  font-variation-settings: 'SOFT' 70, 'WONK' 1;
+  font-size: 1.15rem;
+}
+.packing__tab-sub {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--inchiostro-dim);
+}
+.packing__tab-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--terracotta);
+  margin-top: 0.1rem;
+}
+.packing__panel { display: none; }
+.packing__panel.is-active { display: block; }
+
 .packing__bar {
   display: flex; align-items: center; gap: 1.4rem;
   margin-bottom: 1.6rem;
@@ -254,7 +300,8 @@
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
   .hero, .noi, .route, .days, .rules, .budget, .cucina, .case, .footer,
-  .thread, .hud, .grain, .skip-link, .spritzlight, .packing__reset { display: none !important; }
+  .thread, .hud, .grain, .skip-link, .spritzlight, .packing__reset, .packing__tabs { display: none !important; }
+  .packing__panel { display: block !important; margin-bottom: 1.5rem; }
   .packing { padding: 0; }
   .packing .section__eyebrow { color: #000; }
   .packing .section__title, .pack-cat__name { color: #000; }
